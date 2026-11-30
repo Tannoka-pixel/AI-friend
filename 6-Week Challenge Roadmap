@@ -1,0 +1,11 @@
+[x] Week 1 (Kickoff): Hardware baseline audit, open-source architecture study, GitHub repository setup, and initial project plan.
+
+[ ] Week 2 (Finalise Scope): Short technical proposal, architecture diagram, acceptance criteria, and basic discord.py bot skeleton.
+
+[ ] Week 3 (Execution): Integrate local Ollama LLM with Discord and implement lightweight SQLite/JSON conversation memory.
+
+[ ] Week 4 (Testing): Add one interactive Discord text mini-game, run stability tests, and record testing/error logs.
+
+[ ] Week 5 (Refinement): Optimise prompt handling, fix logged bugs, and complete technical documentation.
+
+[ ] Week 6 (Final Review): Live Discord demonstration, self-evaluation, and final project review.
