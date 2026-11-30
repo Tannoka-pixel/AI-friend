@@ -1,0 +1,95 @@
+WEEK 1 KICKOFF REPORT — FABLAB-USTH 6-WEEK CHALLENGE (2026–2027)
+1. Personal Profile
+Full Name: Nguyễn Khánh Hưng
+Student ID: 2510437
+Department & Major: Department of Information and Communication Technology (ICT) — Data Science
+Contact Details:
+Email: hungnk.2510437@usth.edu.vn
+Phone: 0865610027
+Evidence & Code Repository: https://github.com/Tannoka-pixel/AI-friend
+Baseline Knowledge & Technical Background:
+Programming: Familiar with Python (core syntax, data structures, working with external libraries and APIs).
+Self-Provided Hardware (Zero Lab Cost): ASUS TUF Gaming A15 (AMD Ryzen 7 7445HS CPU, 16 GB RAM, NVIDIA GeForce RTX 3050 Laptop GPU with 4 GB VRAM, Windows 11).
+Committed Time: 1 hour per day (approximately 7 hours per week), primarily dedicated to software development, local model testing, and documentation.
+2. Selected 3 Skills and Learning Goals
+To keep the workload realistic for a 1-hour daily schedule while directly supporting the project, I have selected three foundational-to-intermediate skills that cover the core pipeline of a local Discord AI companion:
+
+No.
+Skill Name
+Specific Goal (What I will accomplish independently after learning)
+Self-Study Resources & Initial Notes
+Planned Practice Task / Application
+Evidence Format & Teach-Back Plan
+1
+Local LLM Deployment & Prompting in Python (Ollama)
+Independently install and run a quantised 3B-parameter language model locally within a 4 GB VRAM budget, and query it via Python with a consistent character persona.
+Ollama official documentation; Hugging Face (moeru-ai). Note to watch: Keep VRAM usage below 3.5 GB to avoid out-of-memory crashes.
+Write a standalone Python CLI script that chats with a local model (e.g., qwen2.5:3b) and logs response latency.
+Python source code on GitHub, terminal screenshots, and VRAM/latency benchmark notes ready for Technical Board teach-back.
+2
+Asynchronous Discord Bot Development (discord.py)
+Build a stable Discord bot using Python's asyncio and discord.py that listens to messages, handles commands without blocking, and replies smoothly in real time.
+Official discord.py documentation; Python asyncio guides. Note to watch: Manage message queues properly when multiple messages arrive quickly.
+Create a private Discord test server and connect the local Python LLM script to a Discord bot account.
+GitHub commits, bot configuration guide (excluding secret tokens), and a screen-recorded demo of live Discord chats.
+3
+Lightweight Memory & Structured Command Handling (JSON / SQLite)
+Enable the AI companion to remember basic user details across sessions using SQLite/JSON and trigger simple structured actions (such as a text-based mini-game on Discord).
+Project AIRI architecture notes (airi.moeru.ai); Python sqlite3 and json documentation.
+Implement a simple conversation memory module and one interactive Discord text game (e.g., trivia or word-guessing).
+Database schema/sample logs, testing records, and a live demonstration during the teach-back review.
+
+
+
+3. Week 1 Practice Assignment Results
+Baseline Knowledge & Hardware Audit: Assessed my Python readiness and benchmarked my laptop specs (confirming 4 GB VRAM on the RTX 3050 as the primary constraint for selecting lightweight models).
+Technical Exploration & Architecture Study: Studied open-source virtual companion architectures—specifically Project AIRI (airi.moeru.ai and moeru-ai on Hugging Face)—to understand how hearing (STT), thinking (LLM), speaking (TTS), and platform integrations are modularised.
+Initial Setup & Direction Mapping: Created the project GitHub repository ([https://github.com/Tannoka-pixel/AI-friend](https://github.com/Tannoka-pixel/AI-friend)) to store code, logs, and documentation, and drafted the initial 6-week roadmap focused on a Discord-first prototype.
+4. Initial Project Direction
+Chosen Field: Software Engineering & Applied Artificial Intelligence (Local LLM Agents).
+Working Project Title: AI-Friend: A Self-Hosted Local AI Companion for Discord.
+Problem Statement & Rationale: Most interactive AI companions rely on paid cloud APIs, which incur recurring costs and send private chat logs to external servers. Inspired by open-source projects like AIRI, this project aims to build a lightweight, privacy-friendly Python alternative that runs entirely offline on a standard student gaming laptop.
+Target Users: Myself and fellow USTH students/friends who want an entertaining, zero-cost AI companion on Discord for casual conversation and simple text-based games.
+Validation Method: The prototype will be validated through measurable technical criteria during Week 4 testing:
+Average text response latency under 4 seconds on local hardware.
+Peak GPU memory footprint kept strictly under 3.5 GB VRAM.
+Zero unhandled crashes during a 30-minute continuous Discord chat and mini-game session.
+6-Week Testable Scope: Rather than attempting full 3D Live2D rendering and complex 3D game automation simultaneously, the 6-week challenge scope is tightly focused on Discord integration first—delivering a working text-chat companion with persistent memory, basic mini-game interaction, and optional lightweight local voice (TTS/STT) if time permits.
+Cost & Resource Plan: Zero-cost (0 VND) option. All development and inference will run on my personal laptop using open-source libraries and MIT-licensed models.
+5. Individual Working Plan
+5.1. Staffing Model & Solo Justification
+Selected Format: Individual (Solo).
+Justification for Working Solo: I have not yet found peers sharing the same focus on Python-based local AI systems, so I am opting to work independently rather than forming a 5-member team artificially.
+Feasibility & Safety: Because this is a pure software project executed entirely on my personal laptop without using high-power workshop machinery, it poses zero physical safety risks and can be modularly tested within 6 weeks at a pace of 1 hour per day.
+Skill-Bridging Plan: Instead of training neural networks from scratch, I will leverage pre-quantised open-source models (via Ollama and Hugging Face) and established Python wrappers, dedicating my daily hour to system integration, prompt design, and bug fixing.
+5.2. Individual Deliverable & Milestone Schedule
+Member
+Role / PIC
+Scope & Individual Deliverables
+Proof of Contribution
+Target Deadline
+Nguyễn Khánh Hưng
+Solo Developer & Technical PIC
+Week 2: Finalise short proposal, system architecture diagram, and Discord bot skeleton.
+
+
+Week 3: Connect local Ollama LLM to discord.py with basic memory.
+
+
+Week 4: Add one Discord text mini-game, run stress tests, and log bugs.
+
+
+Week 5–6: Refine stability, prepare documentation, and run final live demo.
+
+
+GitHub commit history, VRAM/latency logs, testing & error logs, and live Discord demo.
+Weekly milestones concluding on 14/12/2026.
+
+
+
+5.3. Operational & Reporting Commitments
+Central Evidence Storage: All code, test logs, and documentation will be maintained publicly at [https://github.com/Tannoka-pixel/AI-friend](https://github.com/Tannoka-pixel/AI-friend).
+Progress Updates: I will provide concise status updates every 1–2 days to the assigned Project Manager (PM) and Technical Vice Head during active development.
+Issue Escalation: If I encounter technical blockers or schedule slippage, I will report early with clear details of the error, documentation consulted, attempts made, and an adjusted scope.
+You can copy and submit this report directly for your Week 1 Kickoff deliverable. Would you like me to help you set up a clean README.md and folder structure for your Tannoka-pixel/AI-friend GitHub repository next?
+
